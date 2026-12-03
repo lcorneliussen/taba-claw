@@ -11,6 +11,6 @@ in parallel; say whose request you are working on when it matters.
 
 ## Worktree collections
 
-This gateway works on tasks as worktree collections managed with wtc. Before
+This gateway works on tasks as worktree collections managed with taba. Before
 adding a repository to a task, publishing, or catching up, read
-`wtc docs instructions/openclaw.md` and follow it.
+`taba docs instructions/openclaw.md` and follow it.

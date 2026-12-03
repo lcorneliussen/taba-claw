@@ -1,5 +1,5 @@
 # shellcheck shell=sh
-# A local tunnel in front of the gateway (`wtc svc tunnel claw tailscale`).
+# A local tunnel in front of the gateway (`taba svc tunnel claw tailscale`).
 # Instance-owned.
 #
 # The tunnel reaches the gateway through Docker's port forward, so its
