@@ -86,7 +86,7 @@ After upgrading the pinned image or installing a matching plugin, check the
 running components, not only the gateway's health endpoint:
 
 ```sh
-bin/claw compose exec -T claw wtc --version
+bin/claw compose exec -T claw taba --version
 bin/claw openclaw health --json
 bin/claw openclaw gateway call plugins.sessionAction --json \
   --params '{"pluginId":"wtc","actionId":"collection","agentId":"main","sessionKey":"agent:main:wtc-version-check"}'
